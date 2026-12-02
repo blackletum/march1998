@@ -27,7 +27,7 @@ Then:
 Crazy rasputin monk - beta models.\
 Drooga/dermoker - models.\
 Thrill-dev - base for mod.\
-Magic nipples - xash3d 2019 fork, some shaft code, quiver as a base.\
+Freeze team - xash3d 2019 fork, some shaft code, quiver assets/code.\
 Blooresque - zombie models (thank ya).\
 serecky - early houndeye recreation, hud icons for weapons.\
 Companion Doll - germany model pack (I'M SORRY TO MENTION YA)
