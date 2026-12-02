@@ -1013,6 +1013,19 @@ void UTIL_ParticleEffect( const Vector &vecOrigin, const Vector &vecDirection, U
 	PARTICLE_EFFECT( vecOrigin, vecDirection, (float)ulColor, (float)ulCount );
 }
 
+void UTIL_Smoke(const Vector& origin, const float scale, const float framerate)
+{
+	MESSAGE_BEGIN(MSG_PVS, SVC_TEMPENTITY, origin);
+	WRITE_BYTE(TE_SMOKE);
+	WRITE_COORD(origin.x);
+	WRITE_COORD(origin.y);
+	WRITE_COORD(origin.z);
+	WRITE_SHORT(g_sModelIndexSmoke);
+	WRITE_BYTE(scale); // scale * 10
+	WRITE_BYTE(framerate); // framerate
+	MESSAGE_END();
+}
+
 
 float UTIL_Approach( float target, float value, float speed )
 {
