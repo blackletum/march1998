@@ -3,7 +3,7 @@
 basedir		"valve"
 gamedir		"valve"
 
-title		"valve Game Engine"
+title		"March 1998"
 
 startmap		"tr1a0"
 trainmap		"t0a0"
@@ -11,7 +11,7 @@ trainmap		"t0a0"
 dllpath		"bin"
 gamedll		"bin/server.dll"
 
-version		"1.0.0"
+version		"0.9.0"
 icon		"game.ico"
 
 sp_entity		"info_player_start"
